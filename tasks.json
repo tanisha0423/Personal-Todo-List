@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Task 1",
+        "description": "Finish task 1",
+        "category": "Work",
+        "completed": true
+    },
+    {
+        "title": "Task 2",
+        "description": "",
+        "category": "Personal",
+        "completed": false
+    },
+    {
+        "title": "Task 3",
+        "description": "Complete this",
+        "category": "Work",
+        "completed": false
+    }
+]
